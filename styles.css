@@ -1,0 +1,476 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    position: relative;
+    overflow-x: hidden;
+}
+.nav-bar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px;
+    background-color: #161616;
+    position: fixed;
+    top: 0;
+    z-index: 7;
+}
+
+.nav-bar p{
+    font-weight: bold;
+    font-size: 20px;
+    color: lightblue;
+    padding-left: 80px;
+    cursor: pointer;
+}
+.nav-bar ul{
+    padding-right: 80px;
+}
+.nav-bar ul li{
+    display: inline-block;
+    padding: 10px 12px;
+}
+.nav-bar ul li a{
+    text-decoration: none;
+    color: lightblue;
+    transition: 0.2s;
+}
+.nav-bar ul li a:hover{
+    color: rgb(255, 255, 255);
+}
+.main{
+    color: white;
+    height: fit-content;
+    background-color: #161616;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 5%;
+}
+.main .info{
+    padding-top: 19%;
+    padding-left: 8%;
+    flex: 1;
+    
+}
+.main .info h3{
+    color: rgb(185, 185, 185);
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+/* CSS for fade-in-left */
+.main .info h3{
+    opacity: 0;
+    transform: translateX(50px);
+    animation: fadeInRight 1.5s ease-out forwards;
+}
+@keyframes fadeInRight{
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.main .info p{
+    font-size: 25px;
+    line-height: 35px;
+}
+.main .info .cta{
+    color: black;
+    background-color: lightblue;
+    padding: 14px 20px;
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 18px;
+}
+.main .info .cta:hover{
+    opacity: 0.85;
+}
+.main .info .cta:active{
+    opacity: 0.75;
+}
+.main .info .experience{
+    color: rgb(185, 185, 185);
+    font-size: 16px;
+}
+.socials{
+    padding-top: 10px;
+}
+.socials a:hover{
+    opacity: 0.8;
+}
+.socials a:after{
+    opacity: 0.6;
+}
+.main-profile{
+    flex: 1;
+}
+.main-profile .profile{
+    width: 600px;
+    padding-top: 150px;
+    padding-right: 30px;
+}
+.about img{
+    width: 30%;
+    cursor: pointer;
+}
+.about{
+    display: flex;
+    align-items: center;
+    padding: 25px 0;
+}
+.about-text{
+    flex: 1;
+}
+.about .about-text h2{
+    padding-bottom: 10px;
+}
+.about .about-text p{
+    line-height: 30px;
+}
+.about .about-text a{
+    padding: 14px 20px;
+    background-color: lightblue;
+    display: inline-block;
+    border-radius: 12px;
+    color: #161616;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.about .about-text a:hover{
+    opacity: 0.85;
+}
+.about .about-text a:active{
+    opacity: 0.75;
+}
+.services{
+    padding: 25px;
+}
+.services .services-text{
+    display: flex;
+    flex-direction: column;
+}
+.services .services-text h2{
+    text-align: center;
+    padding-bottom: 10px;
+}
+.services .services-text p{
+    line-height: 30px;
+    
+}
+.services .services-text ul{
+    padding: 10px 15px;
+    line-height: 30px;
+
+}
+.services .cta2{
+    text-align: center;
+}
+.services .cta2 p{
+    padding: 15px 0 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+.services .cta2 a{
+    padding: 14px 20px;
+    background-color: lightblue;
+    display: inline-block;
+    border-radius: 12px;
+    color: #161616;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.services .cta2 a:hover{
+    opacity: 0.85;
+}
+.services .cta2 a:active{
+    opacity: 0.75;
+}
+.hamburger{
+    display: none;
+}
+.exit{
+    display: none;
+}
+.testimonials{
+    padding: 25px;
+}
+.testimonials h2{
+    text-align: center;
+    padding-bottom: 10px;
+}
+.testimonials p{
+    line-height: 30px;
+}
+/*CSS for Carousel*/
+
+.carousel{
+    margin: 30px auto;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+}
+
+.group{
+    display: flex;
+    height: 20%;
+    align-items: center;
+}
+.card{
+    align-content: center;
+    padding: 10px 15px;
+    padding-left: 0;
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+.carousel::-webkit-scrollbar{
+    width: 10px;
+}
+.carousel::-webkit-scrollbar-track{
+    background: #e6e6e6;
+    border-radius: 20px;
+}
+.carousel::-webkit-scrollbar-thumb{
+    background: rgb(90, 156, 179);
+    border-radius: 20px;
+}
+/* end of carousel CSS */
+.cta3{
+    text-align: center;
+    padding: 1% 0;
+}
+.cta3 a{
+color: black;
+background-color: lightblue;
+padding: 13px 20px;
+display: inline-block;
+margin-top: 0;
+text-decoration: none;
+border-radius: 12px;
+font-size: 18px;
+}
+.cta3 a:hover{
+    opacity: 0.85;
+}
+.cta3 a:after{
+    opacity: 0.75;
+}
+.footer{
+    background-color: #161616;
+    padding: 20px 15px;
+}
+.footer .name{
+    font-weight: bold;
+    color: rgb(180, 179, 179);
+    padding-bottom: 10px;
+}
+.footer p{
+    font-size: 15px;
+    color: grey;
+}
+.footer .quick-links{
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.footer .quick-links p{
+    font-weight: bold;
+    color: rgb(180, 179, 179);
+}
+.footer .quick-links a{
+    padding: 10px 0;
+    text-decoration: none;
+    color: grey;
+    font-size: 15px;
+    width: fit-content;
+}
+.footer .connect{
+    display: flex;
+    flex-direction: column;
+}
+.footer .connect p{
+        font-weight: bold;
+    color: rgb(180, 179, 179);
+    padding-top: 15px;
+}
+.footer .connect a{
+    padding: 10px 0;
+    text-decoration: none;
+    color: grey;
+    font-size: 15px;
+    width: fit-content;
+}
+.footer a:hover{
+    opacity: 0.8;
+}
+.footer a:active{
+    opacity: 0.6;
+}
+.footer .copyright{
+    padding-top: 25px;
+    color: rgb(180, 179, 179);
+    font-weight: bold;
+}
+@media (max-width: 950px){
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .nav-bar{
+        position: sticky;
+        top: 0;
+        padding: 3px 0;
+        width: 100%;
+    }
+    .nav-bar p{
+        font-size: 18px;
+        padding: 20px ;
+        padding-left: 8%;
+        
+    }
+    .nav-bar ul{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+        background-color: #161616;
+        cursor: pointer;
+        width: 30px;
+        height: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin-right: 8%;
+    }
+    .hamburger div{
+        background-color: lightblue;
+        display: block;
+        width: 100%;
+        height: 3px;
+        
+
+    }
+    .main{
+        flex-direction: column-reverse;
+        margin-top: -2px;
+        width: 100%;
+        
+    }
+    
+    .main .info{
+        padding-top: 170px;
+        padding-left: 20px;
+    }
+    .main-profile{
+        width: 100%;
+    }
+    .main .info p br{
+        display: none;
+    }
+    .main .info p{
+        font-size: 20px;
+        padding: 0 15px;
+    }
+
+    .main-profile .profile{
+        width: 80%;
+        max-width: 80%;
+        text-align: center;
+        margin-left: 10%;
+        padding-top: 20px;
+    }
+    .main .info{
+        text-align: center;
+        padding-left: 0;
+        padding-top: 15px;
+        margin: 0 auto;
+    }
+    .about{
+        margin-top: 0;
+        padding-top: 10%;
+    }
+    .about img{
+        display: none;
+    }
+    .about-text{
+        width: 100%;
+    }
+    .about .about-text h2{
+        text-align: center;
+    }
+    .about .about-text p{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .about .about-text .anchor{
+        font-size: 15px;
+        text-align: center;
+        
+    }
+    .services {
+        padding: 25px 0;
+    }
+    .services .services-text p{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .services .services-text ul{
+        margin-left: 15px;
+    }
+    .testimonials {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .exit{
+        position: fixed;
+        background-color: lightblue;
+        height: 100vh;
+        width: 50%;
+        max-width: 340px;
+        top: 0;
+        right: 0;
+        display: none;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        z-index: 8;
+        padding-left: 10px;
+        padding-top: 20px;
+        transition: 0.5s ease-in-out;
+    }
+    .exit ul{
+        padding: 40px;
+        list-style: none;
+    }
+    
+    .exit ul li{
+        padding: 15px 12px;
+    }
+    .exit ul li a{
+        text-decoration: none;
+        color: #161616;
+        font-weight: bold;
+    }
+
+    .exit-btn{
+        padding: 0 10px;
+        font-size: 40px;
+        font-weight: bold;
+        cursor: pointer;
+        display: inline-block;
+        width: fit-content;
+    }
+
+    .card{
+        height: 350px;
+    }
+
+}
